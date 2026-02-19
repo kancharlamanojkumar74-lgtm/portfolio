@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kancharla Manoj Kumar | Data Analyst</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ================= VIEW TOGGLE ================= -->
+<div class="view-toggle">
+  <button class="view-btn" id="desktopView" onclick="setView('desktop')" title="Desktop View">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+      <rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+      <line x1="8" y1="21" x2="16" y2="21" stroke="currentColor" stroke-width="2"/>
+      <line x1="12" y1="17" x2="12" y2="21" stroke="currentColor" stroke-width="2"/>
+    </svg>
+  </button>
+  <button class="view-btn" id="mobileView" onclick="setView('mobile')" title="Mobile View">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+      <rect x="7" y="2" width="10" height="20" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+      <line x1="10" y1="5" x2="14" y2="5" stroke="currentColor" stroke-width="2"/>
+    </svg>
+  </button>
+</div>
+
+<!-- ================= HOME PAGE ================= -->
+<div id="homePage">
+
+  <section class="hero">
+    <img src="images/profile.jpg" class="profile-img" alt="Profile Photo">
+    <h1>Kancharla Manoj Kumar</h1>
+    <p class="subtitle">Entry-Level Data Analyst | Data Science Enthusiast</p>
+
+    <div class="buttons">
+      <button class="btn primary" onclick="openAbout()">About Me</button>
+      <button class="btn primary" onclick="openSkills()">Skills</button>
+      <button class="btn primary" onclick="openProjects()">Projects</button>
+      <button class="btn primary" onclick="openInternships()">Internships</button>
+      <button class="btn primary" onclick="openContact()">Contact Me</button>
+    </div>
+  </section>
+
+  <!-- SHORT ABOUT -->
+  <section class="card fade-in">
+    <h2>About Me</h2>
+    <p>
+      Entry-level Data Science and Analytics enthusiast with hands-on experience
+      in Python, SQL, Excel, Power BI, and Machine Learning.
+    </p>
+  </section>
+
+</div>
+
+<!-- ================= ABOUT PAGE ================= -->
+<div id="aboutPage" class="hidden">
+
+  <section class="hero">
+    <h1>About Me</h1>
+    <p class="subtitle">Kancharla Manoj Kumar</p>
+    <div class="buttons">
+      <button class="btn primary" onclick="goHome()">⬅ Home</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>About Me</h2>
+    <p>
+      I am an entry-level Data Analyst passionate about working with data,
+      dashboards, and analytics tools.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Education</h2>
+    <div class="education-container">
+      
+      <div class="education-item">
+        <div class="education-info">
+          <h3>B.Tech</h3>
+          <p class="institution">Nalla Narasimha Reddy Group of Institutions</p>
+          <p class="year">2022 - 2026</p>
+        </div>
+        <div class="gpa-chart">
+          <div class="gpa-bar" style="width: 73.5%;" data-gpa="7.35">
+            <span class="gpa-label">CGPA: 7.35</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="education-item">
+        <div class="education-info">
+          <h3>Intermediate (PCMC)</h3>
+          <p class="institution">SR Junior College, Boduppal</p>
+          <p class="year">2022</p>
+        </div>
+        <div class="gpa-chart">
+          <div class="gpa-bar" style="width: 80.1%;" data-gpa="80.1">
+            <span class="gpa-label">80.1%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="education-item">
+        <div class="education-info">
+          <h3>SSC</h3>
+          <p class="institution">Gautham Model School, Korremula</p>
+          <p class="year">2020</p>
+        </div>
+        <div class="gpa-chart">
+          <div class="gpa-bar" style="width: 90.4%;" data-gpa="90.4">
+            <span class="gpa-label">90.4%</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- ================= PROJECTS PAGE ================= -->
+<div id="projectsPage" class="hidden">
+
+  <section class="hero">
+    <h1>Projects</h1>
+    <p class="subtitle">My Work & Experience</p>
+    <div class="buttons">
+      <button class="btn primary" onclick="goHome()">⬅ Home</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <img src="images/sales.jpg" alt="Customer Sales Analytics">
+        <h3>Customer Sales Analytics</h3>
+        <p>Analyzed sales data to identify trends and insights.</p>
+        <a class="btn small" href="https://github.com/kancharlamanojkumar74-lgtm/customer_sales_AnalyticsPj">
+          View Project
+        </a>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <img src="images/guisture.jpg" alt="Hand Gesture Mouse Control">
+        <h3>Hand Gesture Mouse Control</h3>
+        <p>Real-time hand gesture recognition using OpenCV.</p>
+        <a class="btn small" href="https://github.com/kancharlamanojkumar74-lgtm/hand-gesture-mouse-control">
+          View Project
+        </a>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <img src="images/fall.jpg" alt="Human Fall Detection">
+        <h3>Human Fall Detection</h3>
+        <p>YOLO-based fall detection system.</p>
+        <a class="btn small" href="https://github.com/kancharlamanojkumar74-lgtm/Tumble-Detection">
+          View Project
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- ================= SKILLS PAGE ================= -->
+<div id="skillsPage" class="hidden">
+
+  <section class="hero">
+    <h1>Skills</h1>
+    <p class="subtitle">Technical Expertise</p>
+    <div class="buttons">
+      <button class="btn primary" onclick="goHome()">⬅ Home</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Behavioral Skills</h2>
+    <div class="behavioral-skills">
+      <span class="behavioral-tag">Communication</span>
+      <span class="behavioral-tag">Leadership</span>
+      <span class="behavioral-tag">Problem Solving</span>
+      <span class="behavioral-tag">Decision Making</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      
+      <div class="skill-item">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128">
+            <path fill="#3776ab" d="M49.33 62h29.159C86.606 62 93 55.132 93 46.981V19.183c0-7.912-6.632-13.856-14.555-15.176-5.014-.835-10.195-1.215-15.187-1.191-4.99.023-9.612.448-13.805 1.191C37.098 6.188 35 10.758 35 19.183V30h29v4H23.776c-8.484 0-15.914 5.108-18.237 14.811-2.681 11.12-2.8 17.919 0 29.53C7.614 86.983 12.569 93 21.054 93H31V79.952C31 70.315 39.428 62 49.33 62zm-1.838-39.11c-3.026 0-5.478-2.479-5.478-5.545 0-3.079 2.451-5.581 5.478-5.581 3.015 0 5.479 2.502 5.479 5.581-.001 3.066-2.465 5.545-5.479 5.545zm74.789 25.921C120.183 40.363 116.178 34 107.682 34H97v12.981C97 57.031 88.206 65 78.489 65H49.33C41.342 65 35 72.326 35 80.326v27.8c0 7.91 6.745 12.564 14.462 14.834 9.242 2.717 17.994 3.208 29.051 0C85.862 120.831 93 116.549 93 108.126V97H64v-4h43.682c8.484 0 11.647-5.776 14.599-14.66 3.047-9.145 2.916-17.799 0-29.529zm-41.955 55.606c3.027 0 5.479 2.479 5.479 5.547 0 3.076-2.451 5.579-5.479 5.579-3.015 0-5.478-2.502-5.478-5.579 0-3.068 2.463-5.547 5.478-5.547z"></path>
+          </svg>
+        </div>
+        <p>Python</p>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128">
+            <path fill="#00758f" d="M2.2 68.6V15.4L64 42l61.8-26.6v53.2L64 95.2 2.2 68.6zm122.3-53.2v53.2l-60.1 26-60.1-26V15.4l60.1 26 60.1-26zM64 88.9l54.9-23.7V21.8L64 45.5 9.1 21.8v43.4L64 88.9z"></path>
+          </svg>
+        </div>
+        <p>SQL</p>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128">
+            <path fill="#21a366" d="M114.1 2H13.9C7.2 2 2 7.2 2 13.9v100.2c0 6.7 5.2 11.9 11.9 11.9h100.2c6.7 0 11.9-5.2 11.9-11.9V13.9C126 7.2 120.8 2 114.1 2zM95.5 95.5H32.5V32.5h63v63z"></path>
+            <path fill="#21a366" d="M73.3 73.3H54.7V54.7h18.6v18.6z"></path>
+          </svg>
+        </div>
+        <p>Excel</p>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128">
+            <path fill="#f2c811" d="M22.67 47h99.67v73.67H22.67z"></path>
+            <path fill="#000" d="M1.33 22.67h125.34v98.66H1.33z" opacity=".15"></path>
+            <path fill="#f2c811" d="M7.67 29.33h112.66v85.34H7.67z"></path>
+            <path d="M126.67 7.33H1.33v113.34h125.34V7.33zm-6 107.34H7.33V13.33h113.34v101.34z" fill="#000" opacity=".15"></path>
+            <path fill="#f2c811" d="M120.67 13.33H7.33v101.34h113.34V13.33z"></path>
+          </svg>
+        </div>
+        <p>Power BI</p>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128">
+            <path fill="#0acf83" d="M45.5 129c11.9 0 21.5-9.6 21.5-21.5V86H45.5C33.6 86 24 95.6 24 107.5S33.6 129 45.5 129zm0 0"></path>
+            <path fill="#a259ff" d="M24 64.5C24 52.6 33.6 43 45.5 43H67v43H45.5C33.6 86 24 76.4 24 64.5zm0 0"></path>
+            <path fill="#f24e1e" d="M24 21.5C24 9.6 33.6 0 45.5 0H67v43H45.5C33.6 43 24 33.4 24 21.5zm0 0"></path>
+            <path fill="#ff7262" d="M67 0h21.5C100.4 0 110 9.6 110 21.5S100.4 43 88.5 43H67zm0 0"></path>
+            <path fill="#1abcfe" d="M110 64.5c0 11.9-9.6 21.5-21.5 21.5S67 76.4 67 64.5 76.6 43 88.5 43 110 52.6 110 64.5zm0 0"></path>
+          </svg>
+        </div>
+        <p>Machine Learning</p>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128">
+            <path fill="#e44d26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"></path>
+            <path fill="#f16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"></path>
+            <path fill="#ebebeb" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"></path>
+            <path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"></path>
+          </svg>
+        </div>
+        <p>HTML</p>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128">
+            <path fill="#1572b6" d="M19.67 26l8.069 90.493 36.206 10.05 36.307-10.063L108.32 26z"></path>
+            <path fill="#33a9dc" d="M64.001 117.062l29.285-8.121 6.888-77.107H64.001z"></path>
+            <path fill="#fff" d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114H64.001z"></path>
+            <path fill="#ebebeb" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018z"></path>
+            <path fill="#fff" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881z"></path>
+            <path fill="#ebebeb" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711zm-.047 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711z"></path>
+          </svg>
+        </div>
+        <p>CSS</p>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128">
+            <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z"></path>
+            <path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z"></path>
+          </svg>
+        </div>
+        <p>JavaScript</p>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- ================= INTERNSHIPS PAGE ================= -->
+<div id="internshipsPage" class="hidden">
+
+  <section class="hero">
+    <h1>Internships</h1>
+    <p class="subtitle">Professional Experience</p>
+    <div class="buttons">
+      <button class="btn primary" onclick="goHome()">⬅ Home</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="internships-container">
+
+      <!-- Internship 1 -->
+      <div class="internship-item">
+        <div class="internship-header">
+          <h3>AI-ML Virtual Internship</h3>
+          <span class="company">EduSkills</span>
+        </div>
+        <div class="internship-details">
+          <ul>
+            <li>Built image classification models using Python and deep learning.</li>
+            <li>Improved accuracy through preprocessing and tuning.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Internship 2 -->
+      <div class="internship-item">
+        <div class="internship-header">
+          <h3>Web Development Intern</h3>
+          <span class="company">Apex Planet (45 Days)</span>
+        </div>
+        <div class="internship-details">
+          <ul>
+            <li>Developed responsive web applications using HTML, CSS, JavaScript.</li>
+            <li>Integrated APIs to enhance functionality.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- ================= CONTACT PAGE ================= -->
+<div id="contactPage" class="hidden">
+
+  <section class="hero">
+    <h1>Contact Me</h1>
+    <p class="subtitle">Let’s Connect</p>
+    <div class="buttons">
+      <button class="btn primary" onclick="goHome()">⬅ Home</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="contact-links">
+      
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="#00c6ff">
+            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+        </div>
+        <div class="contact-info">
+          <h3>Email</h3>
+          <a href="mailto:kancharlamanojkumar74@gmail.com">kancharlamanojkumar74@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="#0077b5">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </div>
+        <div class="contact-info">
+          <h3>LinkedIn</h3>
+          <a href="https://linkedin.com/in/kancharla-manoj-kumar" target="_blank">linkedin.com/in/kancharla-manoj-kumar</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="#333">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+        </div>
+        <div class="contact-info">
+          <h3>GitHub</h3>
+          <a href="https://github.com/kancharlamanojkumar74-lgtm" target="_blank">github.com/kancharlamanojkumar74-lgtm</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  function hideAll() {
+    document.getElementById("homePage").classList.add("hidden");
+    document.getElementById("aboutPage").classList.add("hidden");
+    document.getElementById("projectsPage").classList.add("hidden");
+    document.getElementById("skillsPage").classList.add("hidden");
+    document.getElementById("internshipsPage").classList.add("hidden");
+    document.getElementById("contactPage").classList.add("hidden");
+  }
+
+  function goHome() {
+    hideAll();
+    document.getElementById("homePage").classList.remove("hidden");
+    window.scrollTo(0, 0);
+  }
+
+  function openAbout() {
+    hideAll();
+    document.getElementById("aboutPage").classList.remove("hidden");
+    window.scrollTo(0, 0);
+  }
+
+  function openProjects() {
+    hideAll();
+    document.getElementById("projectsPage").classList.remove("hidden");
+    window.scrollTo(0, 0);
+  }
+
+  function openSkills() {
+    hideAll();
+    document.getElementById("skillsPage").classList.remove("hidden");
+    window.scrollTo(0, 0);
+  }
+
+  function openInternships() {
+    hideAll();
+    document.getElementById("internshipsPage").classList.remove("hidden");
+    window.scrollTo(0, 0);
+  }
+
+  function openContact() {
+    hideAll();
+    document.getElementById("contactPage").classList.remove("hidden");
+    window.scrollTo(0, 0);
+  }
+
+  // View toggle functionality
+  function setView(viewType) {
+    const body = document.body;
+    const desktopBtn = document.getElementById('desktopView');
+    const mobileBtn = document.getElementById('mobileView');
+    
+    if (viewType === 'mobile') {
+      body.classList.add('mobile-view');
+      mobileBtn.classList.add('active');
+      desktopBtn.classList.remove('active');
+    } else {
+      body.classList.remove('mobile-view');
+      desktopBtn.classList.add('active');
+      mobileBtn.classList.remove('active');
+    }
+  }
+
+  // Set desktop view as default on load
+  window.addEventListener('load', () => {
+    setView('desktop');
+  });
+</script>
+
+</body>
+</html>
