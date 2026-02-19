@@ -604,12 +604,15 @@ body.mobile-view .behavioral-tag {
     flex-direction: column;
     gap: 10px;
     width: 100%;
+    align-items: center;
+    padding: 0 20px;
   }
 
   .btn {
-    width: 100%;
-    max-width: 300px;
+    width: 90%;
+    max-width: 350px;
     padding: 12px 20px;
+    text-align: center;
   }
 
   .card {
